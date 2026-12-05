@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+hf_cache/
+huggingface/
+.venv/
+venv/
+bad_reviews.csv
